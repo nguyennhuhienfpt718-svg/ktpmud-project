@@ -14,6 +14,7 @@
 - **Video demo (3–5 phút):** https://drive.google.com/file/d/1v4SBmBzNm0kURcsZeoJeQSbznqWP2kIu/view?usp=sharing
 - **Hướng dẫn sử dụng:** https://drive.google.com/file/d/1G00rHtTvklrB77yP83d48cQ9rf4Z42NH/view?usp=drive_link
 - **Ảnh chụp:** `docs/home.png`
+- Link sơ đồ: https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=S%C6%A1+%C4%91%E1%BB%93+ch%E1%BB%A9c+n%C4%83ng%2C+usecase.drawio&page-id=CRHuqfIeIwlu0vLvMOic&dark=auto&fbclid=IwY2xjawWhWHRleHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR_L449Kp09cj_obrswmV9xolbSIVvjth7boMGqBDyNnpC8rWrpab0n1Uw58jA_aem_n7Ruwm4Ix538x0gQ3GghHg#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1AXG2ypBukfFZ0O5jm_zfyiVgYxNl1b27%26export%3Ddownload#%7B%22pageId%22%3A%22CRHuqfIeIwlu0vLvMOic%22%7D
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
